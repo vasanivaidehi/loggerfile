@@ -1,0 +1,5 @@
+12-Feb-26 11:20:23:this is a debug message:DEBUG:root:17864:10
+12-Feb-26 11:20:23:module 2 completed and  odule 3 is started:INFO:root:17864:11
+12-Feb-26 11:20:23:the warning message is displaying:WARNING:root:17864:12
+12-Feb-26 11:20:23:the error message is displaying:ERROR:root:17864:13
+12-Feb-26 11:20:23:the critical message is displaying:CRITICAL:root:17864:14

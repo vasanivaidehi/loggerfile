@@ -1,0 +1,5 @@
+ERROR:root:exception detais:
+Traceback (most recent call last):
+  File "d:\python\82.logging_exception.py", line 6, in <module>
+    age=int(input("enter your age:"))
+ValueError: invalid literal for int() with base 10: 'hello'
